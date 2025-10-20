@@ -1,0 +1,28 @@
+<?php  
+$mahasiswa = [
+	["Sandhika Galih", "043040023", "Teknik Informatika",
+	 "sandhikagalih@unpas.ac.id"],
+	["Doddy Ferdiansyah", "063040023", "Teknik Industri",
+	 "doddy@yahoo.com"]
+];
+?>
+<!DOCTYPE html>
+<html>
+<head>
+	<title>Daftar Mahasiswa</title>
+</head>
+<body>
+
+<h1>Daftar Mahasiswa</h1>
+
+<?php foreach( $mahasiswa as $mhs ) : ?>
+<ul>
+	<li>Nama : <?php echo $mhs[0]; ?></li>
+	<li>NRP : <?php echo $mhs[1]; ?></li>
+	<li>Jurusan : <?php echo $mhs[2]; ?></li>
+	<li>Email : <?php echo $mhs[3]; ?></li>
+	
+</ul>
+<?php endforeach; ?>
+</body>
+</html>
